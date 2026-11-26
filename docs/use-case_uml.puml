@@ -52,7 +52,6 @@ Choose_discipline -- Choose_student
 Choose_student -- Change_marks
 Change_marks <.. Add_mark : <<extend>>
 
-admin --|> prepod
 admin -- UC_adminLogin
 UC_adminLogin -- Check_student_list
 Check_student_list -- Add_student_to_list
